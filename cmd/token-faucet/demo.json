@@ -1,0 +1,10 @@
+{
+  "host": "",
+  "port": 9091,
+  "privateKeyBytes": "933IN5CnG5Qls9+BtdOsfwWrSTSeKB3ephZ6EAWeLWwg/d/FFTpFKk8qrIvMghyxug45iZL76WowpCCOIVgNpw==",
+  "tokenRPC": "http://127.0.0.1:60146/ext/bc/e1edr4j8BifyYeK4p1bKqWfyBj16pRPQpY2tKWmZrCTpF1mt4",
+  "amount": 100000000,
+  "startDifficulty": 25,
+  "solutionsPerSalt": 10,
+  "targetDurationPerSalt": 300
+}
